@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="lavaplayer-natives-2.2.6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/lavaplayer-natives-2.2.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lavaplayer-ext-youtube-rotator-2.2.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/lava-common-2.2.6.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
